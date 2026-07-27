@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jmotif.github.io/sax-vsm_site/sitemap.xml
